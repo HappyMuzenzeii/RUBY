@@ -281,6 +281,15 @@ function setupPrices() {
 
     for (let i = 0; i < prices.length; i++) {
         prices[i].title = "Click to add to cart";
+        prices[i].setAttribute("role", "button");
+        prices[i].setAttribute("tabindex", "0");
+
+        prices[i].addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                prices[i].click();
+            }
+        });
 
         prices[i].addEventListener("click", function () {
             let nameTag = prices[i].previousElementSibling;
