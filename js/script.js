@@ -10,13 +10,13 @@ let shopNumber = "260766316514";
 
 // the home page is outside the "pages" folder, so its paths are different
 let inPages = window.location.pathname.toLowerCase().indexOf("/pages/") !== -1;
-let imageFolder = "Media/Images/";
-let homeLink = "index(shop).html";
+let imageFolder = "media/images/";
+let homeLink = "index.html";
 let pagesFolder = "pages/";
 
 if (inPages) {
-    imageFolder = "../Media/Images/";
-    homeLink = "../index(shop).html";
+    imageFolder = "../media/images/";
+    homeLink = "../index.html";
     pagesFolder = "";
 }
 
